@@ -476,58 +476,45 @@ nav a.send-btn:hover{
     padding-right: 6%;
   }
 }
-/* ================= HEADER MOBILE FIX (FINAL) ================= */
+/* ================= HEADER MOBILE FIX (UPDATED) ================= */
 @media (max-width: 600px) {
 
   header {
     flex-direction: row;           /* single row */
     justify-content: space-between;
     align-items: center;
-    padding: 10px 6%;              /* compact height */
+    padding: 10px 6%;              /* reduced height */
     gap: 0;
   }
 
-  /* Logo + Brand (Left Side) */
   .logo {
-    display: flex;
-    align-items: center;
-    justify-content: flex-start;
-    gap: 8px;
-    margin-right: 18px;            /* space from nav */
+    justify-content: flex-start;   /* left aligned */
   }
 
   .logo img {
-    width: 26px;                   /* smaller logo */
+    width: 30px;                   /* slightly smaller logo */
   }
 
   .logo-text {
-    font-size: 1.05rem;
-    letter-spacing: 0.3px;
+    font-size: 1.1rem;             /* slightly smaller text */
   }
 
-  /* Navigation (Right Side) */
   nav {
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-    gap: 14px;
-    margin-left: 18px;             /* space from logo */
     width: auto;
+    justify-content: flex-end;     /* right aligned */
+    gap: 14px;
   }
 
   nav a {
     font-size: 0.85rem;
-    white-space: nowrap;
   }
 
-  /* CTA Button */
   .send-btn {
-    padding: 6px 14px;
+    padding: 6px 14px;             /* compact button */
     font-size: 0.85rem;
   }
 
 }
-
 
 
 </style>
