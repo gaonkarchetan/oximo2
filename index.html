@@ -313,10 +313,6 @@ nav a.send-btn:hover{
 .footer-info{margin-left:56px}
 .footer-info h4{font-size:1.1rem;margin-bottom:14px}
 .footer-info p{color:var(--purple);margin-bottom:4px}
-.footer-socials{display:flex;gap:22px;margin-top:20px}
-.footer-socials a{width:22px;height:22px;display:inline-flex}
-.footer-socials svg{width:100%;height:100%;fill:white;transition:.3s}
-.footer-socials a:hover svg{fill:var(--purple)}
 .footer-bottom{margin-top:50px;font-size:.85rem;opacity:.7}
 /* ===== CONTACT LINK UNDERLINE ANIMATION ===== */
 .contact-link{
@@ -480,35 +476,46 @@ nav a.send-btn:hover{
     padding-right: 6%;
   }
 }
-/* ================= HEADER MOBILE FIX ================= */
+/* ================= HEADER MOBILE FIX (UPDATED) ================= */
 @media (max-width: 600px) {
 
   header {
-    flex-direction: column;
-    gap: 14px;
-    padding: 14px 6%;
+    flex-direction: row;           /* single row */
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 6%;              /* reduced height */
+    gap: 0;
   }
 
   .logo {
-    justify-content: center;
+    justify-content: flex-start;   /* left aligned */
+  }
+
+  .logo img {
+    width: 30px;                   /* slightly smaller logo */
+  }
+
+  .logo-text {
+    font-size: 1.1rem;             /* slightly smaller text */
   }
 
   nav {
-    width: 100%;
-    justify-content: center;
-    gap: 18px;
+    width: auto;
+    justify-content: flex-end;     /* right aligned */
+    gap: 14px;
   }
 
   nav a {
-    font-size: 0.9rem;
+    font-size: 0.85rem;
   }
 
   .send-btn {
-    padding: 8px 18px;
-    font-size: 0.9rem;
+    padding: 6px 14px;             /* compact button */
+    font-size: 0.85rem;
   }
 
 }
+
 
 </style>
 
@@ -670,20 +677,7 @@ nav a.send-btn:hover{
   </a>
 </p>
 
-      <div class="footer-socials">
-        <a href="https://www.instagram.com/oximo.in/" target="_blank" aria-label="Instagram">
-          <svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm10 2H7a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm-5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.5-.9a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2z"/></svg>
-        </a>
-        <a href="https://www.facebook.com/profile.php?id=61585352591770" target="_blank" aria-label="Facebook">
-          <svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H8v-3h2.4V9.3c0-2.4 1.4-3.7 3.6-3.7 1 0 2 .2 2 .2v2.2h-1.1c-1.1 0-1.4.7-1.4 1.4V11H16l-.4 3h-2.5v7A10 10 0 0 0 22 12z"/></svg>
-        </a>
-        <a href="https://x.com/oximoteam" target="_blank" aria-label="X">
-          <svg viewBox="0 0 24 24"><path d="M18.9 2H22l-7.6 8.7L23 22h-6.8l-5.4-6.9L4.7 22H2l8.1-9.3L1 2h6.9l4.9 6.3L18.9 2z"/></svg>
-        </a>
-        <a href="https://www.linkedin.com/in/oximo" target="_blank" aria-label="LinkedIn">
-          <svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3V9zm7 0h3.8v1.6h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6v6.4h-4v-5.7c0-1.4 0-3.2-2-3.2s-2.3 1.5-2.3 3.1v5.8h-4V9z"/></svg>
-        </a>
-      </div>
+     
     </div>
   </div>
   <div class="footer-bottom">
